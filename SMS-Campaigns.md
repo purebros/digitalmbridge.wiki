@@ -34,9 +34,10 @@ The default size of an SMS message is 160 characters, but when the message becom
 The size of 160 characters decreases to 70 characters when using characters that do not exist in the basic set (7-bit). In this case, when we expand the character set (Unicode), each character takes up more space to be represented. This reduces the amount of characters available in a message. Therefore, the size of parts in a multi-part message is 67 characters. An example of a character that generates character Set switching is *á* (a with an acute accent).
 
 **Adding**
-*** External Links:**
+
+**External Links**
 The use of SMS as an interaction channel by embedding a URL in the content of an SMS that will redirect the recipient to a hot site to obtain extended and even personalized information.
 
-*** Landing Page:**
+**Landing Page**
 The use of SMS as an interaction channel by embedding a URL that opens a Landing Page created on the Ermes Pro. 
  
