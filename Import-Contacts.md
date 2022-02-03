@@ -27,8 +27,8 @@ After choose the file is necessary to choose between two options on the Actions 
 
 1. **Use Existing Groups: **if need to import the list of contacts to a group that were already create before on the platform.
 Here will appear 3 options:
-`* Add Contacts: If are all new contacts that must be added to the group and maintain the existing one.`
 
+`* Add Contacts: If are all new contacts that must be added to the group and maintain the existing one.`
 
 `* Replace Contacts: If the new list will replace the previously one.`
 
