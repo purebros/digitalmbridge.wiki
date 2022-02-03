@@ -4,7 +4,7 @@ http://wesend2.com/hermes/campaign-sms/index
 
 `http://wesend2.com/hermes/campaign-sms/create`
 
-https://github.com/purebros/digitalmbridge/blob/main/img/sms%20campaigns.jpg
+![SMS TEXT](https://github.com/purebros/digitalmbridge/blob/main/img/sms%20campaigns.jpg)
 
 An SMS is a simple text message. There are several aspects and tools that our system has and offers that make the use of SMS very efficient and rich in marketing campaigns.
 
