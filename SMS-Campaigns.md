@@ -36,11 +36,31 @@ The size of 160 characters decreases to 70 characters when using characters that
 _**Adding**_
 
 **External Links**
-The use of SMS as an interaction channel by embedding a URL in the content of an SMS that will redirect the recipient to a hot site to obtain extended and even personalized information.
+The use of SMS as an interaction channel by embedding a URL in the content of an SMS that will redirect the recipient to a hot site to obtain extended and even personalized information. Through the [[EXTERNAL_LINK/ID]] field, it is possible to specify the external URL that will be called, as well as customize its parameters with all the information Available in the registration of each contact, in addition to the default parameter that uniquely identifies each recipient (ID).
 
 **Landing Page**
-The use of SMS as an interaction channel by embedding a URL that opens a Landing Page created on the Ermes Pro. 
+The use of SMS as an interaction channel by embedding a URL that opens a Landing Page created on the Ermes Pro generating the inclusion of a short link in the format [[SHORT_LINK/ID]]. This will be replaced by the link that will allow the recipient to access the Landing Page. Each recipient will be uniquely identified when accessing The Landing Page, thus allowing to measure the result of a campaign, in terms of access to the web page, as well as the recipients interaction with it.
 
 
 _**Customization fields**_
  
+Customization fields are enclosed in double braces, such as: [[FIRST_NAME]] .It is possible for each message to be personalized for each recipient individually. For this it is necessary to include the desired contact register field in the message text. In the example given above, each recipient will receive your message with their first name in place of [[FIRST_NAME]] .
+
+_**Text templates**_
+
+Provides the selection of previously registered message texts.
+
+_**Recipients**_
+Must select a previously group create with the contacts. The selected group will be the list that the system will get each contact phone number to send the respective text message. 
+
+_**Scheduling**_
+There are two options of schedule:
+1. Schedule To: insert the date and time that the message will be scheduled already.
+2. Decide Later: the campaign will be saved without a schedule to be sent and then is possible on campaign's action to choose to send now or edit and set a date and time. 
+
+After save the campaign SMS message it will be listed on the main campaigns SMS page with the data of creation, name and with option on actions column. Is it possible on the actions:
+* View: See the details of camping creation after it be sent.
+* Edit: Edit the campaign data if it was not send yet.
+* Report: See all send details per user if the campaign were already sent.
+* Clone a campaign: To clone the campaign and edit just parts of information that need to be replaced in order to be quicker to create similar campaigns.
+
