@@ -5,3 +5,14 @@ Optimize your results and save you time! With a simple click you can simultaneou
 Our data are all consented and GDPR compliant, the Ermes Pro security standard guarantees the inaccessibility to the panel by unauthorized persons.
 
 Ermes Pro: speed and efficiency and creativity, at the service of our customers.
+
+* User-controlled campaign settings and preferences
+* Wizard-driven campaign design and creation
+* Intuitive and scalable content management
+* Advanced link tracking conversion and response handling management
+* Optimized image delivery
+* Automatic error detection and resolution
+* Campaign Properties dashboards and pages (associated components)
+* Tools for viewing, creating and editing text content
+* Promotional and transactional campaigns
+* Personalized and dynamic customer-centric content
